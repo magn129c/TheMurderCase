@@ -2,13 +2,15 @@
 public class WeaponNode {
     private String type;
     private String owner;
-    float x=100;
-    float y=100;
+    float x;
+    float y;
     private List<PersonNode> connectedPersons;
 
-    public WeaponNode(String type, String owner) {
+    public WeaponNode(String type, String owner, float x, float y) {
         this.type = type;
         this.owner = owner;
+        this.x = x;
+        this.y = y;
         
         this.connectedPersons = new ArrayList<>();
     }
